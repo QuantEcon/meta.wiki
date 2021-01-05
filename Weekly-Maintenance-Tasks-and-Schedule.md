@@ -38,9 +38,9 @@ jupinx -cws
 
 where {release == 2020.11} from checkpoint 3
 
-4. (@mmcky) Check whether or not the build server is using the latest version of Anaconda.
+5. (@mmcky) Check whether or not the build server is using the latest version of Anaconda.
 
-5. Test all links are working on all sites by checking the Nightly GitHub Action LinkChecker Results [here](https://github.com/QuantEcon/lecture-python/actions?query=workflow%3A%22Execution+and+Link+Testing+%28Nightly%29%22)
+6. Test all links are working on all sites by checking the Nightly GitHub Action LinkChecker Results [here](https://github.com/QuantEcon/lecture-python/actions?query=workflow%3A%22Execution+and+Link+Testing+%28Nightly%29%22)
 
 ---
 
