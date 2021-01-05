@@ -55,7 +55,7 @@ Migration to Jupyter Book: https://python-advanced.quantecon.org
 
 **Step 1: Initial Deployment as MVP** 
 
-**Timeframe:** 29th January 2021
+**Timeframe:** 6th February 2021
 
 Deploy to `gh-pages` with the following supported:
 
