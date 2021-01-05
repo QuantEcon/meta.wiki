@@ -3,8 +3,8 @@ Weekly Maintenance Checklist
 
 **Schedule:**
 
-1. Monday @ 10am
-2. Friday @ 10am
+1. Monday AM
+2. Friday AM
 
 ---
 
