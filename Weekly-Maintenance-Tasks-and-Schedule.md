@@ -8,7 +8,7 @@ Weekly Maintenance Checklist
 
 ---
 
-For the following sites:
+For the following `jupinx` sites:
 
 - https://python.quantecon.org
 - https://python-advanced.quantecon.org
@@ -44,7 +44,7 @@ where {release == 2020.11} from checkpoint 3
 
 ---
 
-For the following sites:
+For the following `jupyter-book` sites:
 
 - https://python-programming.quantecon.org
 
