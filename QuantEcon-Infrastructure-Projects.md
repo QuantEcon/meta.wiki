@@ -7,6 +7,9 @@
 **Risks to Schedule:**
 
 1. Import executable code from files (**Status:** In-Work, **PR:** https://github.com/executablebooks/MyST-NB/pull/286)
+
+   **Mitigation Option:** Incorporate code in `md` files and revert once support is available
+
 2. Bugs that require software updates during the review phase
 
 ---
