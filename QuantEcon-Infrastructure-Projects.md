@@ -24,7 +24,9 @@ Deploy to `gh-pages` with the following supported:
 3. Google Colab Execution Support (via sphinx-tojupyter)
 4. PDF support (via browser)
 
-with a similar [deployment checklist](https://github.com/QuantEcon/lecture-python-programming.myst/issues/43)
+with:
+- [ ] fixes for [Shu's lecture comparison project](https://github.com/QuantEcon/lecture-python.myst/issues)
+- [ ] a similar [deployment checklist](https://github.com/QuantEcon/lecture-python-programming.myst/issues/43)
 
 **Step 2: Feature Parity with Jupinx**
 
@@ -59,7 +61,9 @@ Deploy to `gh-pages` with the following supported:
 3. Google Colab Execution Support (via sphinx-tojupyter)
 4. PDF support (via browser)
 
-with a similar [deployment checklist](https://github.com/QuantEcon/lecture-python-programming.myst/issues/43)
+with:
+- [ ] conduct a lecture comparison review (@Shu)
+- [ ] a similar [deployment checklist](https://github.com/QuantEcon/lecture-python-programming.myst/issues/43)
 
 **Step 2: Feature Parity with Jupinx**
 
